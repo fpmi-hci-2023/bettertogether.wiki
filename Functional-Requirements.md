@@ -38,6 +38,9 @@
 4. Комната настраивается для нового гостя комнаты
 5. Все пользователи комнаты продолжают просмотр с текущего места
 
+<img width="937" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/3651b5f2-c017-49b6-823b-6fecdbf24a98">
+
+
 <img width="614" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/fdb3b074-8fbf-4b3e-9f30-32a8a74792fa">
 
 ***Основной сценарий***
