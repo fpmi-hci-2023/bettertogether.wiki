@@ -59,6 +59,9 @@
 4. Система верифицирует пользователя
 5. Пользователь оставляет отзыв о фильме в текстовом поле
 
+<img width="914" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/5264c6be-92bb-418a-a99d-8d27b5222c31">
+
+
 <img width="689" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/f94134f1-2e5d-42ed-ab9c-458080d2ac46">
 
 ***Основной сценарий***
