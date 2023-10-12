@@ -9,6 +9,9 @@
 
 **Use case diagrams**
 
+<img width="660" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/08836db5-8632-491e-925f-9e046fd6fb81">
+
+
 <img width="634" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/f12c49da-62eb-41fb-8c34-05d4238f9544">
 
 ***Основной сценарий***
