@@ -58,8 +58,7 @@
 <img width="994" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/f66b0768-d2d3-46d1-ba1b-478553839ad7">
 
 ***Main***
-
-1.The user informs the system that he wants to connect to an open room
+1. The user informs the system that he wants to connect to an open room
 2. The system requests information from the server about existing open rooms
 3. The user selects a room
 4. The system requests video footage from the server
