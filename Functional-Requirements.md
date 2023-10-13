@@ -11,8 +11,6 @@
 
 <img width="1049" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/e8c9aa95-adb7-46fa-872f-be958bd8fc39">
 
-<img width="634" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/f12c49da-62eb-41fb-8c34-05d4238f9544">
-
 ***Основной сценарий***
 
 1. Пользователь сообщает системе о желании создать комнату
@@ -39,9 +37,6 @@
 
 <img width="937" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/3651b5f2-c017-49b6-823b-6fecdbf24a98">
 
-
-<img width="614" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/fdb3b074-8fbf-4b3e-9f30-32a8a74792fa">
-
 ***Основной сценарий***
 1. Пользователь сообщает системе о желании найти фильм
 2. Система запрашивает информацию о фильме с сервера
@@ -59,10 +54,7 @@
 4. Система верифицирует пользователя
 5. Пользователь оставляет отзыв о фильме в текстовом поле
 
-<img width="914" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/5264c6be-92bb-418a-a99d-8d27b5222c31">
-
-
-<img width="689" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/f94134f1-2e5d-42ed-ab9c-458080d2ac46">
+<img width="994" alt="image" src="https://github.com/fpmi-hci-2023/bettertogether/assets/79499222/f66b0768-d2d3-46d1-ba1b-478553839ad7">
 
 ***Основной сценарий***
 
